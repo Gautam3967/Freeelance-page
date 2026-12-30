@@ -1,0 +1,55 @@
+/* EDIT: change these colours to restyle the site */
+:root {
+  --bg: #3a0f2e;
+  --panel: #521a42;
+  --text: #fff4fb;
+  --pop: #ff8fb8;
+  --sky: #9fe3ff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Karla, system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+h1, h2, .price { font-family: Anton, Impact, sans-serif; font-weight: 400; line-height: 1.05; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+
+.notice { background: var(--sky); color: var(--bg); text-align: center; padding: .5rem 1rem; font-weight: 700; }
+header, main, footer { max-width: 66rem; margin: auto; padding: 0 1.25rem; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding-top: 1.25rem; }
+nav { display: flex; gap: 1.25rem; }
+nav a { text-decoration: none; }
+
+.hero { padding: 4rem 0 5rem; text-align: center; }
+h1 { font-size: clamp(3rem, 11vw, 7.5rem); text-transform: uppercase; max-width: 12ch; margin: auto; color: var(--pop); }
+.hero p { font-size: 1.2rem; margin: 1.5rem 0; }
+.button { display: inline-block; max-width: 100%; overflow-wrap: anywhere; background: var(--pop); color: var(--bg); padding: .8rem 1.6rem; border-radius: 99px; font-weight: 700; text-decoration: none; }
+section { padding: 3.5rem 0; }
+h2 { font-size: clamp(2rem, 6vw, 3.5rem); margin-bottom: 1rem; }
+
+.rows > div { display: grid; grid-template-columns: 1fr 2fr; gap: 1rem; padding: 1.25rem 0; border-bottom: 1px solid var(--pop); }
+
+.filters { display: flex; gap: .5rem; margin: 1rem 0; }
+button { font: inherit; padding: .4rem 1rem; border: 2px solid var(--sky); border-radius: 99px; background: none; color: var(--text); cursor: pointer; }
+button[aria-pressed="true"] { background: var(--sky); color: var(--bg); }
+.frames { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; }
+figure { flex: 1 1 16rem; }
+figure.tall { flex: 0 1 12rem; }
+figure[hidden] { display: none; }
+figure div { display: grid; place-items: center; aspect-ratio: 16 / 9; border: 2px dashed var(--pop); background: var(--panel); }
+.tall div { aspect-ratio: 9 / 16; }
+figure video { width: 100%; height: 100%; }
+
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin-top: 1rem; text-align: center; }
+.plans > div { background: var(--panel); padding: 2rem 1rem; border-radius: 16px; }
+.plans .featured { background: var(--pop); color: var(--bg); }
+.price { font-size: 3rem; margin: .5rem 0; }
+
+#contact { text-align: center; }
+#contact p { margin-bottom: 1.5rem; }
+footer { padding-top: 2rem; padding-bottom: 2rem; text-align: center; }
+
+@media (max-width: 600px) {
+  .rows > div { grid-template-columns: 1fr; gap: .25rem; }
+  nav { width: 100%; justify-content: space-between; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

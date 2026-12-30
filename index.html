@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: browser tab title -->
+  <title>Sample design: Northcut Edits, freelance video editor</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Karla:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="notice">Sample design. Northcut Edits is fictional, and prices and contact details are examples.</p>
+
+  <header>
+    <!-- EDIT: business name -->
+    <strong>Northcut Edits</strong>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <!-- EDIT: headline and intro -->
+      <h1>Raw footage in. Finished story out.</h1>
+      <p>Freelance video editing for creators and small businesses.</p>
+      <a class="button" href="#contact">Start a project</a>
+    </div>
+
+    <section id="services">
+      <h2>Services</h2>
+      <!-- EDIT: each <div> is one service -->
+      <div class="rows">
+        <div><h3>Short-form videos</h3><p>Vertical clips with captions, trimmed for social feeds.</p></div>
+        <div><h3>Long-form videos</h3><p>Structure, pacing and sound clean-up for longer uploads.</p></div>
+        <div><h3>Promo videos</h3><p>Short adverts for a product, service or event.</p></div>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Sample work</h2>
+      <p>Placeholders only. Choose a format to filter.</p>
+      <div class="filters">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="wide" aria-pressed="false">Wide</button>
+        <button type="button" data-filter="tall" aria-pressed="false">Vertical</button>
+      </div>
+      <!-- EDIT: replace a placeholder's text with a <video controls src="your-video.mp4"></video> -->
+      <div class="frames">
+        <figure data-type="wide"><div>Video placeholder</div><figcaption>Sample promo video</figcaption></figure>
+        <figure data-type="wide"><div>Video placeholder</div><figcaption>Sample long-form video</figcaption></figure>
+        <figure data-type="tall" class="tall"><div>Video placeholder</div><figcaption>Sample short-form clip</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <p>Example prices for design purposes.</p>
+      <!-- EDIT: plan names, prices and details -->
+      <div class="plans">
+        <div><h3>Short clip</h3><p class="price">₹800</p><p>Up to 60 seconds, 1 revision</p></div>
+        <div class="featured"><h3>Long video</h3><p class="price">₹3,000</p><p>Up to 10 minutes, 2 revisions</p></div>
+        <div><h3>Promo</h3><p class="price">₹2,000</p><p>Up to 90 seconds, 2 revisions</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Got footage?</h2>
+      <p>Tell me what you’re making and when you need it.</p>
+      <!-- EDIT: replace the example email -->
+      <a class="button" href="mailto:hello@example.com?subject=Video%20editing%20enquiry">Email hello@example.com</a>
+    </section>
+  </main>
+
+  <footer>Sample design for a fictional freelance video editor.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
