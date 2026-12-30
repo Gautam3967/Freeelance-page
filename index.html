@@ -1,510 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Claire Mercer — Independent Video Editor (Sample Design)</title>
-  <meta
-    name="description"
-    content="Sample one-page website design for a fictional freelance video editor. Includes services, sample work placeholders, transparent pricing, and email booking."
-  />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: browser tab title -->
+  <title>Sample design: Northcut Edits, freelance video editor</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Karla:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <p class="notice">Sample design. Northcut Edits is fictional, and prices and contact details are examples.</p>
 
-  <!-- Persistent notice labeling the page clearly as a sample design -->
-  <div class="sample-ribbon" role="note" aria-label="Sample design notice">
-    <div class="container sample-ribbon__inner">
-      <span class="sample-ribbon__badge">
-        <span class="rec-dot" aria-hidden="true"></span>
-        Sample Design
-      </span>
-      <p class="sample-ribbon__text">
-        Fictional freelance video editor concept — all rates, placeholders, and contact details are illustrative examples.
-      </p>
-    </div>
-  </div>
-
-  <!-- Site Header -->
-  <header class="site-header" id="siteHeader">
-    <div class="container site-header__inner">
-      <a class="brand" href="#top" aria-label="Claire Mercer Editorial home">
-        <span class="brand__mark" aria-hidden="true">CM</span>
-        <span class="brand__meta">
-          <span class="brand__name">Claire Mercer</span>
-          <span class="brand__role">Picture Editing &amp; Post</span>
-        </span>
-      </a>
-
-      <div class="timecode-pill" aria-hidden="true" title="Scroll position timecode">
-        <span class="timecode-pill__label">TC</span>
-        <span class="timecode-pill__value" id="scrollTimecode">00:00:00:00</span>
-      </div>
-
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a class="site-nav__link" href="#services">Services</a>
-        <a class="site-nav__link" href="#work">Sample Work</a>
-        <a class="site-nav__link" href="#pricing">Pricing</a>
-        <a class="btn btn--sm btn--dark site-nav__cta" href="mailto:bookings@merceredit.example?subject=Video%20Editing%20Inquiry">
-          Email Me
-        </a>
-      </nav>
-
-      <button
-        class="menu-toggle"
-        id="menuToggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="mobileMenu"
-        aria-label="Toggle navigation menu"
-      >
-        <span class="menu-toggle__line"></span>
-        <span class="menu-toggle__line"></span>
-      </button>
-    </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <div class="mobile-menu" id="mobileMenu" hidden>
-      <nav class="mobile-menu__nav container" aria-label="Mobile navigation">
-        <a class="mobile-menu__link" href="#services">Services</a>
-        <a class="mobile-menu__link" href="#work">Sample Work</a>
-        <a class="mobile-menu__link" href="#pricing">Pricing</a>
-        <a class="mobile-menu__link" href="#contact">Contact</a>
-        <a class="btn btn--primary mobile-menu__cta" href="mailto:bookings@merceredit.example?subject=Video%20Editing%20Inquiry">
-          Email bookings@merceredit.example
-        </a>
-      </nav>
-    </div>
+  <header>
+    <!-- EDIT: business name -->
+    <strong>Northcut Edits</strong>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero" id="top">
-      <div class="container hero__grid">
-        <div class="hero__content reveal">
-          <p class="eyebrow">
-            <span class="mono">Independent Editorial Desk</span>
-            <span class="eyebrow__sep" aria-hidden="true">/</span>
-            <span class="mono">Remote Worldwide</span>
-          </p>
+  <main>
+    <div class="hero">
+      <!-- EDIT: headline and intro -->
+      <h1>Raw footage in. Finished story out.</h1>
+      <p>Freelance video editing for creators and small businesses.</p>
+      <a class="button" href="#contact">Start a project</a>
+    </div>
 
-          <h1 class="hero__headline">
-            Rhythm, restraint, and <em>the cut</em> that holds the room.
-          </h1>
-
-          <p class="hero__subcopy">
-            Freelance picture editing, pacing, and finishing for commercial spots,
-            short documentaries, and multi-format campaigns. Structured timelines,
-            clean handoffs, and frame-accurate delivery.
-          </p>
-
-          <div class="hero__actions">
-            <a
-              class="btn btn--primary"
-              href="mailto:bookings@merceredit.example?subject=Project%20Inquiry%20%E2%80%94%20Video%20Editing"
-            >
-              <span>Start a Project</span>
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
-              </svg>
-            </a>
-            <a class="btn btn--ghost" href="#work">Browse Placeholders</a>
-          </div>
-
-          <dl class="hero__specs" aria-label="Editorial desk specifications">
-            <div>
-              <dt class="mono">Primary Suites</dt>
-              <dd>Premiere Pro &middot; DaVinci Resolve</dd>
-            </div>
-            <div>
-              <dt class="mono">Standard Delivery</dt>
-              <dd>ProRes 422 HQ &middot; H.264 / H.265</dd>
-            </div>
-            <div>
-              <dt class="mono">Availability</dt>
-              <dd>Booking Q1&ndash;Q2 (Sample)</dd>
-            </div>
-          </dl>
-        </div>
-
-        <!-- Tactile Screening Slate Placeholder -->
-        <aside class="hero__slate reveal" aria-label="Showreel placeholder frame">
-          <button
-            class="slate-card"
-            type="button"
-            data-open-sample="reel"
-            aria-label="Inspect showreel placeholder preview"
-          >
-            <div class="slate-card__frame">
-              <span class="crop-mark crop-mark--tl" aria-hidden="true"></span>
-              <span class="crop-mark crop-mark--tr" aria-hidden="true"></span>
-              <span class="crop-mark crop-mark--bl" aria-hidden="true"></span>
-              <span class="crop-mark crop-mark--br" aria-hidden="true"></span>
-
-              <div class="slate-card__top mono">
-                <span>REEL_PLACEHOLDER_00</span>
-                <span class="slate-card__live">
-                  <span class="rec-dot" aria-hidden="true"></span>
-                  24 FPS
-                </span>
-              </div>
-
-              <div class="slate-card__center">
-                <span class="play-ring" aria-hidden="true">
-                  <svg width="18" height="20" viewBox="0 0 18 20" fill="none">
-                    <path d="M2 1.8L16.2 10L2 18.2V1.8Z" fill="currentColor" />
-                  </svg>
-                </span>
-                <span class="slate-card__title">2026 Showreel Slot</span>
-                <span class="slate-card__hint mono">Replace with hosted video or embed</span>
-              </div>
-
-              <div class="slate-card__bottom mono">
-                <span>16:9 &middot; 4K MASTER</span>
-                <span>01:30:00</span>
-              </div>
-            </div>
-
-            <!-- Decorative Timeline Scrubber Track -->
-            <div class="slate-timeline" aria-hidden="true">
-              <div class="slate-timeline__track slate-timeline__track--v2">
-                <span class="clip clip--short" style="left: 6%; width: 18%;"></span>
-                <span class="clip clip--accent" style="left: 34%; width: 22%;"></span>
-                <span class="clip clip--short" style="left: 68%; width: 14%;"></span>
-              </div>
-              <div class="slate-timeline__track slate-timeline__track--v1">
-                <span class="clip" style="left: 0%; width: 28%;"></span>
-                <span class="clip" style="left: 29%; width: 32%;"></span>
-                <span class="clip" style="left: 62%; width: 21%;"></span>
-                <span class="clip" style="left: 84%; width: 16%;"></span>
-              </div>
-              <div class="slate-timeline__track slate-timeline__track--a1">
-                <span class="clip clip--audio" style="left: 0%; width: 100%;"></span>
-              </div>
-              <span class="slate-timeline__playhead"></span>
-            </div>
-          </button>
-          <p class="hero__caption mono">
-            Placeholder media slate &mdash; click to inspect interactive preview panel.
-          </p>
-        </aside>
+    <section id="services">
+      <h2>Services</h2>
+      <!-- EDIT: each <div> is one service -->
+      <div class="rows">
+        <div><h3>Short-form videos</h3><p>Vertical clips with captions, trimmed for social feeds.</p></div>
+        <div><h3>Long-form videos</h3><p>Structure, pacing and sound clean-up for longer uploads.</p></div>
+        <div><h3>Promo videos</h3><p>Short adverts for a product, service or event.</p></div>
       </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="section section--lined" id="services">
-      <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <p class="eyebrow mono">01 / Capabilities</p>
-            <h2 class="section-title">Services built for clean post-production.</h2>
-          </div>
-          <p class="section-lead">
-            From raw camera cards to broadcast-ready masters. Select any discipline below
-            to review typical deliverables and workflow handoffs.
-          </p>
-        </div>
-
-        <div class="ledger" id="servicesAccordion">
-          <article class="ledger__item reveal">
-            <button
-              class="ledger__trigger"
-              type="button"
-              aria-expanded="true"
-              aria-controls="service-panel-1"
-              id="service-btn-1"
-            >
-              <span class="ledger__num mono">01</span>
-              <span class="ledger__heading">Offline &amp; Narrative Editing</span>
-              <span class="ledger__tag mono">Commercial &middot; Doc &middot; Brand</span>
-              <span class="ledger__icon" aria-hidden="true"></span>
-            </button>
-            <div class="ledger__panel" id="service-panel-1" role="region" aria-labelledby="service-btn-1">
-              <div class="ledger__body">
-                <p>
-                  Story assembly, pacing passes, selects reels, and structured cutdowns.
-                  Every project runs with clearly labeled sequences and organized media bins
-                  so internal teams or agencies can step in effortlessly.
-                </p>
-                <ul class="spec-list mono">
-                  <li>Proxy ingest &amp; timeline sync</li>
-                  <li>Assembly, rough cut &amp; fine cut rounds</li>
-                  <li>Timecoded review link workflow</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="ledger__item reveal">
-            <button
-              class="ledger__trigger"
-              type="button"
-              aria-expanded="false"
-              aria-controls="service-panel-2"
-              id="service-btn-2"
-            >
-              <span class="ledger__num mono">02</span>
-              <span class="ledger__heading">Multi-Format Campaign Cutdowns</span>
-              <span class="ledger__tag mono">16:9 &middot; 4:5 &middot; 9:16</span>
-              <span class="ledger__icon" aria-hidden="true"></span>
-            </button>
-            <div class="ledger__panel" id="service-panel-2" role="region" aria-labelledby="service-btn-2" hidden>
-              <div class="ledger__body">
-                <p>
-                  Reframing and re-pacing hero edits for paid social, landing pages,
-                  events, and vertical placements. Titles, safe zones, and opening hooks
-                  are adjusted individually rather than auto-cropped.
-                </p>
-                <ul class="spec-list mono">
-                  <li>30s, 15s, and 6s broadcast/social lifts</li>
-                  <li>Custom reframing &amp; graphic positioning</li>
-                  <li>Burned-in captions &amp; SRT / VTT sidecars</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="ledger__item reveal">
-            <button
-              class="ledger__trigger"
-              type="button"
-              aria-expanded="false"
-              aria-controls="service-panel-3"
-              id="service-btn-3"
-            >
-              <span class="ledger__num mono">03</span>
-              <span class="ledger__heading">Color Balance &amp; Light Finishing</span>
-              <span class="ledger__tag mono">DaVinci Resolve</span>
-              <span class="ledger__icon" aria-hidden="true"></span>
-            </button>
-            <div class="ledger__panel" id="service-panel-3" role="region" aria-labelledby="service-btn-3" hidden>
-              <div class="ledger__body">
-                <p>
-                  Consistent camera matching, shot-to-shot exposure balancing, and tasteful
-                  look development for web and commercial delivery. Ready for XML/EDL handoff
-                  when a dedicated DI colorist is attached.
-                </p>
-                <ul class="spec-list mono">
-                  <li>Log-to-Rec.709 color management</li>
-                  <li>Skin tone &amp; continuity matching</li>
-                  <li>Clean XML / AAF conform prep</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="ledger__item reveal">
-            <button
-              class="ledger__trigger"
-              type="button"
-              aria-expanded="false"
-              aria-controls="service-panel-4"
-              id="service-btn-4"
-            >
-              <span class="ledger__num mono">04</span>
-              <span class="ledger__heading">Dialogue Cleanup &amp; Audio Prep</span>
-              <span class="ledger__tag mono">Mix &middot; Stems &middot; Foley</span>
-              <span class="ledger__icon" aria-hidden="true"></span>
-            </button>
-            <div class="ledger__panel" id="service-panel-4" role="region" aria-labelledby="service-btn-4" hidden>
-              <div class="ledger__body">
-                <p>
-                  Noise reduction, music editing to picture, subtle transition SFX, and
-                  loudness normalization tailored to broadcast or streaming specs.
-                  Full stem exports included on final wrap.
-                </p>
-                <ul class="spec-list mono">
-                  <li>Dialogue EQ &amp; room-tone cleanup</li>
-                  <li>Licensed music cutting &amp; stems</li>
-                  <li>-14 LUFS web / -23 LUFS broadcast targets</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <!-- Compact 4-Step Process Strip -->
-        <div class="process-strip reveal" aria-label="Typical project workflow">
-          <div class="process-strip__step">
-            <span class="mono process-strip__num">Step 01</span>
-            <h3 class="process-strip__title">Brief &amp; Ingest</h3>
-            <p>Scope confirmation, footage transfer, and proxy sync.</p>
-          </div>
-          <div class="process-strip__step">
-            <span class="mono process-strip__num">Step 02</span>
-            <h3 class="process-strip__title">Rough Cut</h3>
-            <p>Core story shape, music bed, and pacing pass for review.</p>
-          </div>
-          <div class="process-strip__step">
-            <span class="mono process-strip__num">Step 03</span>
-            <h3 class="process-strip__title">Fine Cut &amp; Notes</h3>
-            <p>Consolidated timecoded revisions, polish, and sound balance.</p>
-          </div>
-          <div class="process-strip__step">
-            <span class="mono process-strip__num">Step 04</span>
-            <h3 class="process-strip__title">Master Wrap</h3>
-            <p>Aspect-ratio exports, caption files, and archived project.</p>
-          </div>
-        </div>
+    <section id="work">
+      <h2>Sample work</h2>
+      <p>Placeholders only. Choose a format to filter.</p>
+      <div class="filters">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="wide" aria-pressed="false">Wide</button>
+        <button type="button" data-filter="tall" aria-pressed="false">Vertical</button>
+      </div>
+      <!-- EDIT: replace a placeholder's text with a <video controls src="your-video.mp4"></video> -->
+      <div class="frames">
+        <figure data-type="wide"><div>Video placeholder</div><figcaption>Sample promo video</figcaption></figure>
+        <figure data-type="wide"><div>Video placeholder</div><figcaption>Sample long-form video</figcaption></figure>
+        <figure data-type="tall" class="tall"><div>Video placeholder</div><figcaption>Sample short-form clip</figcaption></figure>
       </div>
     </section>
 
-    <!-- Sample Work Placeholders (Screening Room Dark Band) -->
-    <section class="section section--dark" id="work">
-      <div class="container">
-        <div class="section-head section-head--dark reveal">
-          <div>
-            <p class="eyebrow mono">02 / Screening Room</p>
-            <h2 class="section-title">Sample work placeholders.</h2>
-          </div>
-          <p class="section-lead">
-            Reserved slots showing how finished reels, spec cuts, and campaign deliverables
-            will be presented. No real client names or fabricated credits are included.
-          </p>
-        </div>
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <p>Example prices for design purposes.</p>
+      <!-- EDIT: plan names, prices and details -->
+      <div class="plans">
+        <div><h3>Short clip</h3><p class="price">₹800</p><p>Up to 60 seconds, 1 revision</p></div>
+        <div class="featured"><h3>Long video</h3><p class="price">₹3,000</p><p>Up to 10 minutes, 2 revisions</p></div>
+        <div><h3>Promo</h3><p class="price">₹2,000</p><p>Up to 90 seconds, 2 revisions</p></div>
+      </div>
+    </section>
 
-        <!-- Category Filter Bar -->
-        <div class="filter-bar reveal" role="tablist" aria-label="Filter sample work placeholders">
-          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">
-            All Slots <span class="mono filter-btn__count">06</span>
-          </button>
-          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="commercial">
-            Commercial <span class="mono filter-btn__count">02</span>
-          </button>
-          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="documentary">
-            Documentary <span class="mono filter-btn__count">01</span>
-          </button>
-          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="social">
-            Vertical / Social <span class="mono filter-btn__count">02</span>
-          </button>
-          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="longform">
-            Long-Form <span class="mono filter-btn__count">01</span>
-          </button>
-        </div>
+    <section id="contact">
+      <h2>Got footage?</h2>
+      <p>Tell me what you’re making and when you need it.</p>
+      <!-- EDIT: replace the example email -->
+      <a class="button" href="mailto:hello@example.com?subject=Video%20editing%20enquiry">Email hello@example.com</a>
+    </section>
+  </main>
 
-        <!-- Placeholder Grid -->
-        <div class="reel-grid" id="reelGrid">
-          <article class="reel-card reveal" data-category="commercial">
-            <button class="reel-card__trigger" type="button" data-open-sample="slot-01">
-              <div class="reel-thumb reel-thumb--169 reel-thumb--grain-a">
-                <div class="reel-thumb__top mono">
-                  <span>SLOT 01</span>
-                  <span>00:30</span>
-                </div>
-                <div class="reel-thumb__center">
-                  <span class="reel-thumb__frame-label mono">PLACEHOLDER MEDIA</span>
-                  <span class="reel-thumb__ratio mono">2.39:1 / 16:9</span>
-                </div>
-                <div class="reel-thumb__bars" aria-hidden="true">
-                  <span></span><span></span><span></span><span></span><span></span><span></span>
-                </div>
-              </div>
-              <div class="reel-card__meta">
-                <div class="reel-card__row">
-                  <h3 class="reel-card__title">Broadcast Spot Placeholder</h3>
-                  <span class="mono reel-card__badge">Commercial</span>
-                </div>
-                <p class="reel-card__desc">
-                  Offline assembly, rhythmic sound design, and color-balanced master delivery.
-                </p>
-                <span class="reel-card__action mono">Inspect slot details &rarr;</span>
-              </div>
-            </button>
-          </article>
-
-          <article class="reel-card reveal" data-category="documentary">
-            <button class="reel-card__trigger" type="button" data-open-sample="slot-02">
-              <div class="reel-thumb reel-thumb--169 reel-thumb--grain-b">
-                <div class="reel-thumb__top mono">
-                  <span>SLOT 02</span>
-                  <span>08:45</span>
-                </div>
-                <div class="reel-thumb__center">
-                  <span class="reel-thumb__frame-label mono">PLACEHOLDER MEDIA</span>
-                  <span class="reel-thumb__ratio mono">16:9 &middot; 24 FPS</span>
-                </div>
-                <div class="reel-thumb__bars" aria-hidden="true">
-                  <span></span><span></span><span></span><span></span><span></span><span></span>
-                </div>
-              </div>
-              <div class="reel-card__meta">
-                <div class="reel-card__row">
-                  <h3 class="reel-card__title">Short Documentary Placeholder</h3>
-                  <span class="mono reel-card__badge">Documentary</span>
-                </div>
-                <p class="reel-card__desc">
-                  Multi-cam interview stringouts, B-roll pacing, and dialogue cleanup pass.
-                </p>
-                <span class="reel-card__action mono">Inspect slot details &rarr;</span>
-              </div>
-            </button>
-          </article>
-
-          <article class="reel-card reveal" data-category="social">
-            <button class="reel-card__trigger" type="button" data-open-sample="slot-03">
-              <div class="reel-thumb reel-thumb--169 reel-thumb--grain-c">
-                <div class="reel-thumb__top mono">
-                  <span>SLOT 03</span>
-                  <span>00:15</span>
-                </div>
-                <div class="reel-thumb__center">
-                  <span class="reel-thumb__frame-label mono">VERTICAL CUTDOWN</span>
-                  <span class="reel-thumb__ratio mono">9:16 &middot; 30 FPS</span>
-                </div>
-                <div class="reel-thumb__bars" aria-hidden="true">
-                  <span></span><span></span><span></span><span></span><span></span><span></span>
-                </div>
-              </div>
-              <div class="reel-card__meta">
-                <div class="reel-card__row">
-                  <h3 class="reel-card__title">Paid Social Lift Placeholder</h3>
-                  <span class="mono reel-card__badge">Social</span>
-                </div>
-                <p class="reel-card__desc">
-                  Three hook variations, manual reframing, and crisp burned-in captions.
-                </p>
-                <span class="reel-card__action mono">Inspect slot details &rarr;</span>
-              </div>
-            </button>
-          </article>
-
-          <article class="reel-card reveal" data-category="commercial">
-            <button class="reel-card__trigger" type="button" data-open-sample="slot-04">
-              <div class="reel-thumb reel-thumb--169 reel-thumb--grain-d">
-                <div class="reel-thumb__top mono">
-                  <span>SLOT 04</span>
-                  <span>01:00</span>
-                </div>
-                <div class="reel-thumb__center">
-                  <span class="reel-thumb__frame-label mono">PLACEHOLDER MEDIA</span>
-                  <span class="reel-thumb__ratio mono">16:9 &middot; 4K</span>
-                </div>
-                <div class="reel-thumb__bars" aria-hidden="true">
-                  <span></span><span></span><span></span><span></span><span></span><span></span>
-                </div>
-              </div>
-              <div class="reel-card__meta">
-                <div class="reel-card__row">
-                  <h3 class="reel-card__title">Product Film Placeholder</h3>
-                  <span class="mono reel-card__badge">Commercial</span>
-                </div>
-                <p class="reel-card__desc">
-                  Clean motion pacing, macro detail sequencing, and Web/Keynote exports.
-                </p>
-                <span class="reel-card__action mono">Inspect slot details &rarr;</span>
-              </div>
-            </button>
-          </article>
-
-          <article class="reel-card reveal" data-category="longform">
-            <button class="reel-card__trigger" type="button" data-open-sample="slot-05">
-              <div class="reel-thumb reel-thumb--169 reel-thumb--grain-a">
-                <div class="reel-thumb__top mono">
-                  <span>SLOT 05
+  <footer>Sample design for a fictional freelance video editor.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
